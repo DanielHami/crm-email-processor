@@ -1,0 +1,7 @@
+{
+    "email_label": "TEST",
+    "email_template": {
+        "subject": "Thank you for your inquiry - {name}",
+        "body": "Dear {name},\n\nThank you for reaching out to us. We have received your message and one of our team members will get back to you within 24-48 hours.\n\nBest regards,\nYour Company Team"
+    }
+}
